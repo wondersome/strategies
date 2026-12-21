@@ -30,6 +30,8 @@ The scripts are deliberately short. The full article for each one explains the i
 
 The HRC notebook computes the clusters and weights on the whole sample, so its backtest knows the future correlation structure. Treat it as a teaching example; for an honest test, re-estimate on a rolling window.
 
+The notebooks also run on Kaggle: [kaggle.com/ayrat444](https://www.kaggle.com/ayrat444).
+
 ## Run any strategy
 
 ```bash
