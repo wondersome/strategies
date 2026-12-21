@@ -2,7 +2,7 @@
 
 Buy a close above the 20-day high; sell a close below the 10-day low or a 3x ATR trailing stop.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wondersome/strategies/blob/main/05-donchian-turtle-bitcoin/notebook.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wondersome/strategies/blob/main/05-donchian-turtle-bitcoin/notebook.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/ayrat444/turtle-trading-donchian-breakout-on-bitcoin)
 
 ## Run
 

@@ -2,7 +2,7 @@
 
 Buy a sharp dip inside an uptrend, sell on the bounce.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wondersome/strategies/blob/main/01-rsi2-bollinger-mean-reversion/notebook.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wondersome/strategies/blob/main/01-rsi2-bollinger-mean-reversion/notebook.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/ayrat444/rsi-2-mean-reversion-on-spy-simple-backtest)
 
 ## Run
 
