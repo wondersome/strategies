@@ -19,6 +19,8 @@ The scripts are deliberately short. The full article for each one explains the i
 | [Volatility-managed portfolio: hold less stock after a wild month](09-volatility-managed-portfolio/) | Each month, scale SPY exposure by the inverse of last month's realized variance (capped at 1.5x), so the strategy has the same average risk as buy and hold. | [Article](https://algoedgeinsights.beehiiv.com/p/the-do-less-strategy-hold-less-stock-when-markets-get-wild) |
 | [KAMA: Kaufman's Adaptive Moving Average on Oracle (ORCL)](10-kama-adaptive-moving-average/) | KAMA moves fast when price trends cleanly and almost stops when price is noisy. | [Article](https://algoedgeinsights.beehiiv.com/p/kama-kaufman-adaptive-moving-average-strategy-python) |
 | [Confidence-scored hammer candle + RSI mean reversion on Tesla (TSLA)](11-hammer-rsi-mean-reversion/) | Score every candle from 0 to 1 on how much it looks like a hammer (long lower wick, body near the top, small upper wick). | [Article](https://algoedgeinsights.beehiiv.com/p/risk-aware-hammer-rsi-mean-reversion-trading-strategy-grid-search-backtesting-and-walk-forward-optim) |
+| [EMA crossover on stocks, gold and Bitcoin](12-ema-crossover-multi-asset/) | Hold an asset while its 10-day EMA is above its 100-day EMA, cash otherwise. | [Article](https://algoedgeinsights.beehiiv.com/p/backtesting-moving-averages-across-multiple-asset-classes) |
+| [Multi-timeframe dual momentum across 8 ETFs](13-multi-timeframe-dual-momentum/) | Each month, score 8 asset-class ETFs on 1-, 3- and 12-month momentum (ranked against each other), keep only those above their 200-day average, and hold the top 4 equally. | [Article](https://algoedgeinsights.beehiiv.com/p/time-series-momentum-analysis-a-closer-look-with-python) |
 
 ## Notebooks
 
