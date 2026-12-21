@@ -2,12 +2,16 @@
 
 Every month, rank 29 well-known stocks by momentum, low volatility or short-term reversal, and hold the top 6 equally weighted. Benchmark: all 29 equally weighted.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wondersome/strategies/blob/main/07-three-factor-stock-ranking/notebook.ipynb)
+
 ## Run
 
 ```bash
 pip install yfinance pandas numpy
 python strategy.py
 ```
+
+Or open `notebook.ipynb` in Colab or Kaggle and run all cells.
 
 It downloads the data, runs the rule and prints CAGR, Sharpe and max drawdown. Change the settings at the top of the script to try other tickers or dates.
 

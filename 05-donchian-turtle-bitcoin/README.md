@@ -2,12 +2,16 @@
 
 Buy a close above the 20-day high; sell a close below the 10-day low or a 3x ATR trailing stop.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wondersome/strategies/blob/main/05-donchian-turtle-bitcoin/notebook.ipynb)
+
 ## Run
 
 ```bash
 pip install yfinance pandas numpy
 python strategy.py
 ```
+
+Or open `notebook.ipynb` in Colab or Kaggle and run all cells.
 
 It downloads the data, runs the rule and prints CAGR, Sharpe and max drawdown. Change the settings at the top of the script to try other tickers or dates.
 
